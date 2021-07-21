@@ -1,7 +1,6 @@
 Index
 
-Github Help
-
+[Github](https://github.com/io-richardson/Reference-Notes/wiki/Github-Help)
 
 
 Windows Commands
